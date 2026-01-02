@@ -1,0 +1,48 @@
+{
+  "t2i_models": [
+    {
+      "name": "Stable Diffusion v1.5 (Standard)",
+      "id": "runwayml/stable-diffusion-v1-5",
+      "url": "https://huggingface.co/runwayml/stable-diffusion-v1-5",
+      "recommendedVram": "4GB",
+      "description": "Fast, reliable, and runs on most GPUs. Good starting point."
+    },
+    {
+      "name": "DreamShaper 8 (Artistic)",
+      "id": "Lykon/dreamshaper-8",
+      "url": "https://huggingface.co/Lykon/dreamshaper-8",
+      "recommendedVram": "4GB",
+      "description": "Excellent for artistic styles, paintings, and illustrations. Based on SD1.5."
+    },
+    {
+      "name": "Realistic Vision V5.1 (Photo)",
+      "id": "SG161222/Realistic_Vision_V5.1_noVAE",
+      "url": "https://huggingface.co/SG161222/Realistic_Vision_V5.1_noVAE",
+      "recommendedVram": "4GB",
+      "description": "Optimized for photorealistic portraits and scenery. Based on SD1.5."
+    },
+    {
+      "name": "SDXL Base 1.0 (High Quality)",
+      "id": "stabilityai/stable-diffusion-xl-base-1.0",
+      "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
+      "recommendedVram": "12GB",
+      "description": "Superior detail and prompt adherence. Requires high VRAM and compute power."
+    }
+  ],
+  "i2v_models": [
+    {
+      "name": "SVD XT (Default - 25 Frames)",
+      "id": "stabilityai/stable-video-diffusion-img2vid-xt",
+      "url": "https://huggingface.co/stabilityai/stable-video-diffusion-img2vid-xt",
+      "recommendedVram": "8GB",
+      "description": "Generates longer clips (25 frames). Best balance of quality and motion."
+    },
+    {
+      "name": "SVD Standard (Faster - 14 Frames)",
+      "id": "stabilityai/stable-video-diffusion-img2vid",
+      "url": "https://huggingface.co/stabilityai/stable-video-diffusion-img2vid",
+      "recommendedVram": "6GB",
+      "description": "Generates shorter clips (14 frames). Faster generation and lower VRAM usage."
+    }
+  ]
+}
